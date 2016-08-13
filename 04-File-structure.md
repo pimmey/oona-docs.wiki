@@ -24,6 +24,9 @@
 ### `favicons`
 This directory contains favicons. And a file called `manifest.json`, which you should edit by placing your company's name in it.
 
+### `gulp`
+You can find gulp commands here, they are being injected into gulpfile.js in the project's root.
+
 ### `libs`
 The place for the libraries used in this template.
 
