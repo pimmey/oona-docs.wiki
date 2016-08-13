@@ -8,6 +8,7 @@
 ├── gulp/
 ├── libs/
 ├── mailer/
+├── pages/
 ├── src/
 │   ├── jade/
 │   ├── sass/
@@ -32,6 +33,9 @@ The place for the libraries used in this template.
 
 ### `mailer`
 PHP files that are needed to make the contact form function are located here. In `templates` directory you'll be able to find the predesigned mail templates.
+
+### `pages`
+This is a dedicated directory for all your AJAX pages. It's obligatory to place them here.
 
 ### `src`
 #### `jade`
