@@ -39,14 +39,12 @@ This is a dedicated directory for all your AJAX pages. It's obligatory to place 
 
 ### `src`
 #### `jade`
-- `./` (i.e. the directory itself) is the home directory of all your `.jade` files, particularly `base.jade` and all of the skin files
+- `./` (i.e. the directory itself) is the home directory of all your `.jade` files, particularly `index.jade`
 - `layout` contains header and footer layouts
-- `posts` is a directory for the blog posts
-- `projects` is where all your projects and their modals are located
-- `section` contains all the sections, which are later included into `base.jade`
-- `team-modals` contains team modals. Since team members are shown in a carousel, the modals couldn't share the same parent as their triggers. They need to be placed outside of the carousel.
+- `pages` is a directory for the pages source
 
 #### `sass`
-- `./` contains the main `react.scss` file as well as all of its components
-- `linea` is where Linea icons source is kept
-- `skins` contains the skin specific styles
+- `./` contains the main `oona.scss` file as well as all of its components
+- `components` holds styles for various components of the theme
+- `mixins` contains several Sass mixins
+- `pages` contains page-specific styles
