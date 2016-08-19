@@ -16,7 +16,7 @@
 
 ### `assets`
 - `build` contains minified and optimised core `.css` and `.js` files
-- `config` contains general JavaScript config file and [Snazzy Maps](http://snazzymaps.com) styles JSON
+- `config` contains general JavaScript config file
 - `css` contains compiled `react.css` and `linea.css`
 - `font` contains the font files
 - `images` contains the page's images, divided by category. Put all of your images in this directory, as that's where they get optimised via [Gulp tasks](#tasks)
