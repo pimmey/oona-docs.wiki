@@ -17,10 +17,10 @@
 ### `assets`
 - `build` contains minified and optimised core `.css` and `.js` files
 - `config` contains general JavaScript config file
-- `css` contains compiled `react.css` and `linea.css`
-- `font` contains the font files
+- `css` contains compiled `oona.css` and `linea.css`
+- `fonts` contains the font files
 - `images` contains the page's images, divided by category. Put all of your images in this directory, as that's where they get optimised via [Gulp tasks](#tasks)
-- `js` contains the core JavaScript file as well as a `skins` directory, containing skin specific JavaScript files
+- `js` contains the core JavaScript file, config file and various custom scripts
 
 ### `favicons`
 This directory contains favicons. And a file called `manifest.json`, which you should edit by placing your company's name in it.
